@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|c:\\users\\dasha\\source\\repos\\agrotoolapp\\agrotool\\views\\productsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|solutionrelative:agrotool\\views\\productsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|c:\\users\\dasha\\source\\repos\\agrotoolapp\\agrotool\\views\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|solutionrelative:agrotool\\views\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|c:\\users\\dasha\\source\\repos\\agrotoolapp\\agrotool\\database\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|solutionrelative:agrotool\\database\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|c:\\users\\dasha\\source\\repos\\agrotoolapp\\agrotool\\views\\productdialogform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|solutionrelative:agrotool\\views\\productdialogform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|c:\\users\\dasha\\source\\repos\\agrotoolapp\\agrotool\\database\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|solutionrelative:agrotool\\database\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|c:\\users\\dasha\\source\\repos\\agrotoolapp\\agrotool\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|solutionrelative:agrotool\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|c:\\users\\dasha\\source\\repos\\agrotoolapp\\agrotool\\views\\notificationsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|solutionrelative:agrotool\\views\\notificationsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|c:\\users\\dasha\\source\\repos\\agrotoolapp\\agrotool\\views\\requestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{238E3A5C-1A5F-490C-9342-937DFD6308D8}|AgroTool\\AgroTool.csproj|solutionrelative:agrotool\\views\\requestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Database\\NotificationService.cs",
+              "RelativeDocumentMoniker": "AgroTool\\Database\\NotificationService.cs",
+              "ToolTip": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Database\\NotificationService.cs",
+              "RelativeToolTip": "AgroTool\\Database\\NotificationService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAIwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T14:56:55.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Views\\MainForm.cs",
+              "RelativeDocumentMoniker": "AgroTool\\Views\\MainForm.cs",
+              "ToolTip": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Views\\MainForm.cs",
+              "RelativeToolTip": "AgroTool\\Views\\MainForm.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwEcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T14:35:13.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductsForm.cs",
+              "DocumentMoniker": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Views\\ProductsForm.cs",
+              "RelativeDocumentMoniker": "AgroTool\\Views\\ProductsForm.cs",
+              "ToolTip": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Views\\ProductsForm.cs",
+              "RelativeToolTip": "AgroTool\\Views\\ProductsForm.cs",
+              "ViewState": "AgIAAB4BAAAAAAAAAAAcwC8BAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T14:33:51.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductDialogForm.cs",
+              "DocumentMoniker": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Views\\ProductDialogForm.cs",
+              "RelativeDocumentMoniker": "AgroTool\\Views\\ProductDialogForm.cs",
+              "ToolTip": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Views\\ProductDialogForm.cs",
+              "RelativeToolTip": "AgroTool\\Views\\ProductDialogForm.cs",
+              "ViewState": "AgIAAEwBAAAAAAAAAAAmwGABAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T14:32:37.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Database\\ProductService.cs",
+              "RelativeDocumentMoniker": "AgroTool\\Database\\ProductService.cs",
+              "ToolTip": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Database\\ProductService.cs",
+              "RelativeToolTip": "AgroTool\\Database\\ProductService.cs",
+              "ViewState": "AgIAANsAAAAAAAAAAAAUwOkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T14:31:57.609Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "AgroTool\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Models\\Product.cs",
+              "RelativeToolTip": "AgroTool\\Models\\Product.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA3wA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T14:31:10.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NotificationsForm.cs",
+              "DocumentMoniker": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Views\\NotificationsForm.cs",
+              "RelativeDocumentMoniker": "AgroTool\\Views\\NotificationsForm.cs",
+              "ToolTip": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Views\\NotificationsForm.cs",
+              "RelativeToolTip": "AgroTool\\Views\\NotificationsForm.cs",
+              "ViewState": "AgIAAEoBAAAAAAAAAAAmwF8BAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T14:07:09.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RequestForm.cs",
+              "DocumentMoniker": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Views\\RequestForm.cs",
+              "RelativeDocumentMoniker": "AgroTool\\Views\\RequestForm.cs",
+              "ToolTip": "C:\\Users\\dasha\\source\\repos\\AgroToolApp\\AgroTool\\Views\\RequestForm.cs",
+              "RelativeToolTip": "AgroTool\\Views\\RequestForm.cs",
+              "ViewState": "AgIAALEAAAAAAAAAAAAmwM0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T22:47:53.194Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
